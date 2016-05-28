@@ -41,6 +41,8 @@ var data = Utils.requestUrl(url)
 console.log(data.split(',')[1] * amount)
 ```
 
+[> Read a blogpost about implementation of `currency` command](http://www.namekdev.net/2016/04/check-exchange-rates-using-the-console/)
+
 ### Module
 
 Module definition looks like this:
