@@ -1,5 +1,7 @@
 1. [Introduction](Home)
 
+    1. [Basic usage](Usage)
+
 2. [Scripting API](Scripting-API)
 
 3. [Modules](Modules)
