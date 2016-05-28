@@ -59,4 +59,4 @@ exports.commands = {
 
 [> Read more about Modules on Wiki](Modules)
 
-To see more sophisticated module take a look at this [blogpost about `filesystem` module](http://www.namekdev.net/2016/05/modules-in-the-console-filesystem-module-as-an-example/).
+[> Read this blogpost about `filesystem` module](http://www.namekdev.net/2016/05/modules-in-the-console-filesystem-module-as-an-example/) to see a more sophisticated example of module
