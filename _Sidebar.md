@@ -1,5 +1,10 @@
-[Introduction](Home)
+1. [Introduction](Home)
 
-[Scripting API](Scripting-API)
+2. [Scripting API](Scripting-API)
 
-[Modules](Modules)
+3. [Modules](Modules)
+
+4. [Custom argument completion](Argument-completion)
+
+5. [Programmable REPL](REPL)
+
