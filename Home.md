@@ -45,19 +45,6 @@ console.log(data.split(',')[1] * amount)
 
 ### Module
 
-Module definition looks like this:
-
-```js
-module.exports = {
-	onload: function() { },
-	onunload: function() { },
-	commands: { ... },
-	commandLineHandler: { ... }
-}
-```
-
-where every part of it is optional.
-
 Same `currency` command would be implemented this way:
 
 ```js
@@ -68,6 +55,6 @@ exports.commands = {
 }
 ```
 
-[Read more about Modules on Wiki](Modules)
+[> Read more about Modules on Wiki](Modules)
 
 To see more sophisticated module take a look at this [blogpost about `filesystem` module](http://www.namekdev.net/2016/05/modules-in-the-console-filesystem-module-as-an-example/).
