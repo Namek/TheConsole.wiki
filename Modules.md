@@ -11,11 +11,8 @@ module.exports = {
 	onload: function() { },
 	onunload: function() { },
 	commands: { },
-
-completeArgument: function(arg) { }
-
-	// REPL
-	commandLineHandler: {
+	completeArgument: function(arg) { }
+	commandLineHandler: {	// this is REPL
 		initContext: function() { },
 		handleCompletion: function(input) { },
 		handleExecution: function(input, utils, context) { },
@@ -24,7 +21,7 @@ completeArgument: function(arg) { }
 }
 ```
 
-note that every part (`onload`, `onunload`, `commands`, `completeArgument`, `commandLineHandler`) is optional.
+Note: every exported property is optional.
 
 [> Read a blogpost about example `filesystem` module](http://www.namekdev.net/2016/05/modules-in-the-console-filesystem-module-as-an-example/).
 
@@ -35,13 +32,3 @@ http://www.namekdev.net/2016/04/the-state-of-importing-node-js-modules-into-java
 http://www.namekdev.net/2016/04/modules-in-the-console-take-one/
 
 http://www.namekdev.net/2016/04/modules-in-the-console-take-two-reload/
-
-
-## Argument/input/path completion
-
-http://www.namekdev.net/2016/05/argument-completion-for-commands-in-the-console/
-
-## Command Line Handler a.k.a. REPL
-
-http://www.namekdev.net/2016/04/repl-or-even-better/ - before implementation
-http://www.namekdev.net/2016/05/scriptable-repl-in-the-console/ - after
