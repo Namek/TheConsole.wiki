@@ -10,3 +10,5 @@ module.exports.commandLineHandler: {
 	}
 }
 ```
+
+Please note, that The Console doesn't need this custom module defining a JavaScript REPL to evaluate JavaScript. By default, if The Console doesn't understand given command it tries to evaluate given input as JavaScript.
