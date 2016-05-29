@@ -10,4 +10,6 @@
 
 1. [Programmable REPL](REPL)
 
+    * [JavaScript evaluator](REPL-JavaScript)
+
     * [Cygwin Bash](REPL-Bash)
