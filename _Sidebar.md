@@ -10,3 +10,4 @@
 
 1. [Programmable REPL](REPL)
 
+    1. [Bash](REPL-Bash)
