@@ -18,13 +18,13 @@ The Console looks like a shell which is a little more special because commands c
 
 ## Single-file Scripts vs Modules
 
-The Main difference is this:
+The main difference is this:
 
 1. single-file script is evaluated as a whole thing every time a command is invoked
 
 2. module is evaluated once (when loaded) and lives inside JavaScript all the time and can provide multiple commands or other things
 
-### Example Single-file Scripts
+### Example of Single-file Scripts
  `currency.js` which stands for `currency` command
 
 ```js
