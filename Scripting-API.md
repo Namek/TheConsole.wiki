@@ -13,6 +13,7 @@ Utils.execAsync(filePath)
 Utils.getClassName(object)
 Utils.openUrl(encodeURI(someUrl))
 Utils.requestUrl(url) //HTTP GET
+Utils.completePath(absolutePath)
 console.log(text)
 console.log(text, color)
 console.error(text)
