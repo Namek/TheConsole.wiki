@@ -26,11 +26,10 @@ System // Java: System.class
 ```
 
 Sources for globals:
-* `Utils` is placed in [JsUtilsProvider.xtend](src/net/namekdev/theconsole/scripts/execution/JsUtilsProvider.xtend)
-* `console` is [ConsoleProxy.xtend](src/net/namekdev/theconsole/scripts/ConsoleProxy.xtend)
-* whole file script is lanched by [ConsoleContext.xtend#runJs()](src/net/namekdev/theconsole/state/ConsoleContext.xtend)
-* Java->JavaScript bindings are made in [JavaScriptExecutor#ctor](src/net/namekdev/theconsole/scripts/execution/JavaScriptExecutor.xtend)
-[ConsoleContext.xtend#createJsEnvironment](src/net/namekdev/theconsole/state/ConsoleContext.xtend)
+* `Utils` is placed in [JsUtilsProvider.xtend](https://github.com/Namek/TheConsole/blob/3c43c78b5b0bef9c716833753c6531c81670332d/src/net/namekdev/theconsole/scripts/execution/JsUtilsProvider.xtend)
+* `console` is [ConsoleProxy.xtend](https://github.com/Namek/TheConsole/blob/3c43c78b5b0bef9c716833753c6531c81670332d/src/net/namekdev/theconsole/scripts/ConsoleProxy.xtend)
+* whole file script is lanched by [ConsoleContext.xtend#runJs()](https://github.com/Namek/TheConsole/blob/3c43c78b5b0bef9c716833753c6531c81670332d/src/net/namekdev/theconsole/state/ConsoleContext.xtend)
+* Java->JavaScript bindings are made in [JavaScriptEnvironment#ctor](https://github.com/Namek/TheConsole/blob/3c43c78b5b0bef9c716833753c6531c81670332d/src/net/namekdev/theconsole/scripts/execution/JavaScriptEnvironment.xtend)
 
 ### Script Storage
 
